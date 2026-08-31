@@ -1,0 +1,10 @@
+{
+  "name": "serpent-duel-online",
+  "version": "1.0.0",
+  "description": "2-player online snake battle with abilities",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
